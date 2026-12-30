@@ -19,7 +19,7 @@ Title/meta/keywords, canonical, Open Graph, Twitter card, JSON-LD `WebApplicatio
 
 ## Adsterra slots
 
-Labeled placeholders in `index.html` — paste Adsterra code at each comment:
+Live 300x250 ad code in existing slots in `index.html`, premium gold/navy logo/favicon, Cloudflare auto-deploy connected:
 
 - Leaderboard 728×90 (top)
 - In-content 300×250
