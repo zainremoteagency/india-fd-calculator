@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India FD Calculator 2026 — Fixed Deposit Maturity & Interest Calculator</title>
+<meta name="description" content="Free India FD Calculator: calculate fixed deposit maturity amount, interest earned, quarterly compounding, monthly payout and senior citizen rates in ₹. Compare indicative SBI, HDFC, ICICI, Axis & PNB FD rates.">
+<meta name="keywords" content="india fd calculator,fixed deposit calculator,fd maturity calculator,fd interest calculator,senior citizen fd,sbi fd calculator,hdfc fd calculator">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://india-fd-calculator.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="India FD Calculator — Fixed Deposit Maturity & Interest">
+<meta property="og:description" content="Calculate FD maturity, interest, compounding and senior citizen returns instantly in ₹.">
+<meta property="og:url" content="https://india-fd-calculator.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#071a2e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>₹</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"India FD Calculator","url":"https://india-fd-calculator.pages.dev/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free fixed deposit maturity and interest calculator for India with compounding, payout options and senior citizen rates."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is FD maturity calculated in India?","acceptedAnswer":{"@type":"Answer","text":"For cumulative FDs, Maturity = P × (1 + r/n)^(n×t), where P is deposit, r annual rate, n compounding periods per year and t tenure in years. Indian banks usually compound quarterly."}},{"@type":"Question","name":"How much extra interest do senior citizens get on FD?","acceptedAnswer":{"@type":"Answer","text":"Most Indian banks offer senior citizens about 0.50% extra per annum on fixed deposits."}},{"@type":"Question","name":"Is FD interest taxable in India?","acceptedAnswer":{"@type":"Answer","text":"Yes. FD interest is taxable as income from other sources. Banks deduct 10% TDS when annual interest exceeds ₹40,000 (₹50,000 for senior citizens)."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f3f7f5;color:#0b2239}
+a{color:#047857}header{background:linear-gradient(135deg,#071a2e,#0b3b4f 55%,#065f46);color:#fff;padding:18px 20px 54px}
+.wrap{max-width:1180px;margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;font-weight:800}.logo span{color:#34d399}.badge{background:#ffffff22;border:1px solid #ffffff33;padding:6px 12px;border-radius:999px;font-size:13px}
+h1{font-size:clamp(32px,5vw,56px);line-height:1.05;margin:34px 0 12px;max-width:800px}.sub{color:#c7e8dc;font-size:18px;max-width:760px;line-height:1.6}
+.ad{margin:18px auto;background:#fff;border:2px dashed #94a3b8;color:#64748b;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;font-size:13px;letter-spacing:.04em;padding:10px}
+.ad-leader{max-width:728px;min-height:90px}.ad-box{max-width:300px;min-height:250px}.ad-tall{max-width:300px;min-height:600px}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin-top:-34px}.card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 12px 35px #0b22391a}
+label{font-weight:700;display:block;margin:18px 0 8px}input,select{width:100%;padding:13px 14px;border:1.5px solid #cbd5e1;border-radius:12px;font-size:17px;background:#fff}
+input[type=range]{padding:0;accent-color:#059669}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.hint{color:#64748b;font-size:13px;margin-top:6px}
+.toggle{display:flex;gap:10px;align-items:center;background:#ecfdf5;border:1px solid #a7f3d0;padding:14px;border-radius:12px;margin-top:18px}.toggle input{width:auto;transform:scale(1.3)}
+.result{background:linear-gradient(160deg,#071a2e,#064e3b);color:#fff}.result .big{font-size:clamp(34px,4vw,48px);font-weight:900;color:#6ee7b7;margin:6px 0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.stat{background:#ffffff14;border:1px solid #ffffff22;border-radius:14px;padding:14px}.stat b{display:block;font-size:20px;margin-top:4px}
+.donut{width:180px;height:180px;border-radius:50%;margin:22px auto;display:flex;align-items:center;justify-content:center}.donut i{width:112px;height:112px;background:#0a2e3f;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;text-align:center;padding:10px}
+.legend{text-align:center;color:#d1fae5;font-size:14px}button{background:#059669;color:#fff;border:0;padding:13px 20px;border-radius:12px;font-weight:800;cursor:pointer;font-size:15px}button.secondary{background:#e2e8f0;color:#0b2239}
+section{margin:34px 0}h2{font-size:30px;margin:0 0 14px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #0b223912}th,td{padding:13px 15px;text-align:left;border-bottom:1px solid #e2e8f0}th{background:#071a2e;color:#fff}tr.clickable{cursor:pointer}tr.clickable:hover{background:#ecfdf5}
+.cols{display:grid;grid-template-columns:1fr 320px;gap:22px;align-items:start}.faq details{background:#fff;border-radius:14px;padding:16px 18px;margin:10px 0;box-shadow:0 6px 18px #0b22390d}summary{font-weight:800;cursor:pointer}.faq p{color:#475569;line-height:1.65}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:16px;line-height:1.6}footer{background:#071a2e;color:#cbd5e1;padding:34px 20px 90px;margin-top:44px;line-height:1.7}
+.sticky-ad{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(728px,100%);min-height:50px;margin:0;border-radius:12px 12px 0 0;z-index:50;box-shadow:0 -6px 20px #0003}
+@media(max-width:860px){.grid,.cols{grid-template-columns:1fr}.ad-tall{min-height:250px}.row{grid-template-columns:1fr 1fr}}
+@media print{.ad,.sticky-ad,button{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="nav"><div class="logo">₹ FD<span>Calc</span> India</div><div class="badge">Free • No sign-up • 2026</div></div>
+<h1>India FD Calculator</h1><p class="sub">Calculate your Fixed Deposit maturity amount, interest earned, monthly or quarterly payout and senior-citizen returns — instantly, in Indian Rupees.</p></div></header>
+<div class="wrap">
+<!-- Adsterra Slot: Leaderboard 728x90 — paste Adsterra code here -->
+<div class="ad ad-leader" data-ad-slot="adsterra-leaderboard-728x90">ADSTERRA AD SLOT<br>Leaderboard 728 × 90</div>
+<main class="grid">
+<div class="card" aria-label="FD calculator inputs">
+<label for="amount">Deposit amount (₹)</label><input id="amount" type="number" value="100000" min="1000" step="1000"><input id="amountRange" type="range" min="10000" max="5000000" step="5000" value="100000" aria-label="Deposit amount slider">
+<div class="row"><div><label for="rate">Interest rate (% p.a.)</label><input id="rate" type="number" value="7.10" min="0" max="15" step="0.05"></div>
+<div><label for="compound">Compounding</label><select id="compound"><option value="4" selected>Quarterly</option><option value="12">Monthly</option><option value="2">Half-yearly</option><option value="1">Yearly</option></select></div></div>
+<div class="row"><div><label for="years">Tenure — years</label><input id="years" type="number" value="5" min="0" max="25"></div>
+<div><label for="months">Tenure — extra months</label><input id="months" type="number" value="0" min="0" max="11"></div></div>
+<label for="payout">Payout type</label><select id="payout"><option value="cumulative" selected>Cumulative (interest at maturity)</option><option value="monthly">Monthly interest payout</option><option value="quarterly">Quarterly interest payout</option></select>
+<div class="toggle"><input id="senior" type="checkbox"><label for="senior" style="margin:0">Senior citizen (+0.50% p.a.)</label></div>
+<p class="hint">Most Indian banks compound FD interest quarterly. Rates change often — always confirm the current rate with your bank.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button onclick="window.print()">Print / Save PDF</button><button class="secondary" onclick="shareResult()">Share result</button></div>
+</div>
+<div class="card result" aria-live="polite"><div>Maturity amount</div><div class="big" id="maturity">₹0</div><div id="summaryLine"></div>
+<div class="donut" id="donut"><i id="donutLabel">FD</i></div><div class="legend">● Principal &nbsp; ● Interest earned</div>
+<div class="stats"><div class="stat">Interest earned<b id="interest">₹0</b></div><div class="stat">Effective rate<b id="effRate">0%</b></div><div class="stat">Periodic payout<b id="periodic">—</b></div><div class="stat">Total value<b id="totalValue">₹0</b></div></div></div>
+</main>
+<!-- Adsterra Slot: In-content 300x250 — paste Adsterra code here -->
+<div class="ad ad-box" data-ad-slot="adsterra-incontent-300x250">ADSTERRA AD SLOT<br>300 × 250</div>
+<div class="cols"><div>
+<section><h2>Year-by-year growth</h2><table><thead><tr><th>Year</th><th>Opening</th><th>Interest</th><th>Closing balance</th></tr></thead><tbody id="growth"></tbody></table></section>
+<section><h2>Indicative bank FD rates in India</h2><p>Tap a row to load that rate into the calculator. Indicative general-public rates for medium tenure — verify before investing.</p>
+<table><thead><tr><th>Bank</th><th>Indicative rate</th><th>Senior citizen</th></tr></thead><tbody id="banks"></tbody></table></section>
+<section><h2>How FD interest is calculated</h2><div class="card"><p><strong>Cumulative FD:</strong> Maturity = P × (1 + r/n)<sup>n×t</sup></p><p><strong>Monthly/quarterly payout FD:</strong> interest is paid out each period on the principal, so there is no compounding on paid-out interest.</p><p>Where <strong>P</strong> = deposit, <strong>r</strong> = annual rate, <strong>n</strong> = compounding periods per year, <strong>t</strong> = tenure in years. Example: ₹1,00,000 at 7.10% compounded quarterly for 5 years grows to about ₹1,42,300.</p></div></section>
+<section class="note"><strong>Tax &amp; TDS note:</strong> FD interest is taxable as “income from other sources”. Banks deduct 10% TDS if annual interest exceeds ₹40,000 (₹50,000 for senior citizens). Submit Form 15G/15H if eligible. Deposits are insured by DICGC up to ₹5 lakh per depositor per bank.</section>
+<section class="faq"><h2>Frequently asked questions</h2>
+<details><summary>Which compounding is used for FD in India?</summary><p>Most banks compound quarterly for cumulative FDs, which is the default in this calculator.</p></details>
+<details><summary>How much extra do senior citizens earn?</summary><p>Typically 0.50% p.a. extra over the general-public rate. Tick the senior-citizen toggle to include it.</p></details>
+<details><summary>Monthly payout vs cumulative — which earns more?</summary><p>Cumulative FDs earn more overall because interest compounds. Monthly payout suits regular income needs.</p></details>
+<details><summary>What happens on premature withdrawal?</summary><p>Banks usually apply a penalty of about 0.5%–1% on the applicable rate for the period the deposit was held.</p></details>
+<details><summary>Is this calculator free?</summary><p>Yes — free, private and runs entirely in your browser. No data leaves your device.</p></details></section>
+</div><aside><!-- Adsterra Slot: Sidebar 300x600 — paste Adsterra code here --><div class="ad ad-tall" data-ad-slot="adsterra-sidebar-300x600">ADSTERRA AD SLOT<br>Sidebar 300 × 600</div></aside></div>
+</div>
+<footer><div class="wrap"><strong>India FD Calculator</strong> — for education and estimation only, not financial advice. Interest rates are indicative and change without notice; confirm with your bank before investing.<br>Built with Google Stitch + AI Studio • Deployed on Cloudflare Pages • © 2026</div></footer>
+<!-- Adsterra Slot: Sticky mobile banner — paste Adsterra code here -->
+<div class="ad sticky-ad" data-ad-slot="adsterra-sticky-banner">ADSTERRA STICKY BANNER SLOT</div>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const banks=[['State Bank of India (SBI)',6.80],['HDFC Bank',7.10],['ICICI Bank',7.10],['Axis Bank',7.25],['Punjab National Bank (PNB)',6.80],['Bank of Baroda',7.15],['Kotak Mahindra Bank',7.20]];
+$('banks').innerHTML=banks.map(b=>`<tr class="clickable" onclick="setRate(${b[1]})"><td>${b[0]}</td><td>${b[1].toFixed(2)}%</td><td>${(b[1]+0.5).toFixed(2)}%</td></tr>`).join('');
+function setRate(r){$('rate').value=r.toFixed(2);calc();window.scrollTo({top:0,behavior:'smooth'})}
+function calc(){
+ const P=Math.max(0,+$('amount').value||0),base=Math.max(0,+$('rate').value||0),r=(base+($('senior').checked?0.5:0))/100,n=+$('compound').value;
+ const monthsTotal=Math.max(1,(+$('years').value||0)*12+(+$('months').value||0)),t=monthsTotal/12,pay=$('payout').value;
+ let maturity,interest,periodic='—';
+ if(pay==='cumulative'){maturity=P*Math.pow(1+r/n,n*t);interest=maturity-P}
+ else{interest=P*r*t;maturity=P;periodic=fmt(P*r/(pay==='monthly'?12:4))+(pay==='monthly'?' / month':' / quarter')}
+ const eff=pay==='cumulative'?(Math.pow(1+r/n,n)-1)*100:r*100;
+ $('maturity').textContent=fmt(pay==='cumulative'?maturity:P+interest);
+ $('summaryLine').textContent=`${fmt(P)} at ${(r*100).toFixed(2)}% for ${Math.floor(monthsTotal/12)}y ${monthsTotal%12}m • ${pay}`;
+ $('interest').textContent=fmt(interest);$('effRate').textContent=eff.toFixed(2)+'% p.a.';$('periodic').textContent=periodic;$('totalValue').textContent=fmt(P+interest);
+ const pct=P+interest>0?interest/(P+interest)*100:0;$('donut').style.background=`conic-gradient(#34d399 0 ${pct}%,#38bdf8 ${pct}% 100%)`;$('donutLabel').textContent=pct.toFixed(1)+'% interest';
+ let rows='',bal=P;const fullYears=Math.ceil(t);
+ for(let y=1;y<=fullYears;y++){const frac=Math.min(1,t-(y-1));const open=bal;bal=pay==='cumulative'?P*Math.pow(1+r/n,n*Math.min(y,t)):P+P*r*Math.min(y,t);rows+=`<tr><td>${y}</td><td>${fmt(open)}</td><td>${fmt(bal-open)}</td><td>${fmt(bal)}</td></tr>`}
+ $('growth').innerHTML=rows;
+}
+function shareResult(){const text='My FD maturity: '+$('maturity').textContent+' ('+$('summaryLine').textContent+') — India FD Calculator';if(navigator.share)navigator.share({title:'India FD Calculator',text,url:location.href});else{navigator.clipboard&&navigator.clipboard.writeText(text+' '+location.href);alert('Result copied to clipboard')}}
+['amount','rate','compound','years','months','payout','senior'].forEach(id=>$(id).addEventListener('input',calc));
+$('amountRange').addEventListener('input',e=>{$('amount').value=e.target.value;calc()});
+$('amount').addEventListener('input',e=>{$('amountRange').value=Math.min(5000000,Math.max(10000,+$('amount').value||10000))});
+calc();
+</script>
+</body>
+</html>
